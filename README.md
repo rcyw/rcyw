@@ -1,7 +1,11 @@
-# Hi, I’m Wayne
+<p align="center">
+  <a href="https://rcyw.github.io/">
+    <img src="assets/rcyw-platinum.svg" alt="Wayne (@rcyw) — interactive Mac OS 9 Platinum desktop with Alpine Linux in the browser" width="100%">
+  </a>
+</p>
 
-I build open-source tools and infrastructure for people working with AI agents.
+Hi, I’m **Wayne** — I build open-source tools and infrastructure for people working with AI agents.
 
-[Homepage](https://rcyw.github.io/) · [Writing on Wayne’s Desk](https://rcyw.github.io/desk/) · [Open source at cofy-x](https://github.com/cofy-x)
-
-<img src="assets/desk-lamp.png" alt="A warm desk lamp illuminating a small retro window" width="226">
+- **Homepage:** [rcyw.github.io](https://rcyw.github.io/) — an interactive Mac OS 9 Platinum desktop with an in-browser Alpine Linux terminal
+- **Writing:** [Wayne’s Desk](https://rcyw.github.io/desk/) — essays, daily AI briefs, and notes
+- **Open Source:** [cofy-x](https://github.com/cofy-x) — open-source tools for human–agent collaboration

@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320" role="img" aria-labelledby="title desc">
+  <title id="title">Wayne (@rcyw) — Platinum 9 Desktop</title>
+  <desc id="desc">Classic Mac OS 9 Platinum window welcoming visitors to Wayne's interactive desktop homepage with Alpine Linux in the browser.</desc>
+  <defs>
+    <clipPath id="card-clip">
+      <rect x="0" y="0" width="960" height="320" rx="8" ry="8" />
+    </clipPath>
+
+    <!-- Classic Platinum 9 lavender diagonal twill wallpaper -->
+    <pattern id="twill-135" width="24" height="24" patternUnits="userSpaceOnUse" patternTransform="rotate(135)">
+      <rect x="0" y="5" width="24" height="1" fill="#a2a2c3" fill-opacity="0.30" />
+      <rect x="0" y="11" width="24" height="1" fill="#5a5a87" fill-opacity="0.30" />
+      <rect x="0" y="17" width="24" height="1" fill="#a2a2c3" fill-opacity="0.30" />
+      <rect x="0" y="23" width="24" height="1" fill="#5a5a87" fill-opacity="0.30" />
+    </pattern>
+    <pattern id="twill-45" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect x="0" y="0" width="16" height="1" fill="#6c6c9b" fill-opacity="0.34" />
+      <rect x="0" y="8" width="16" height="1" fill="#6c6c9b" fill-opacity="0.34" />
+    </pattern>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <!-- Lavender desktop wallpaper -->
+    <rect x="0" y="0" width="960" height="320" fill="#8585ae" />
+    <rect x="0" y="0" width="960" height="320" fill="url(#twill-135)" />
+    <rect x="0" y="0" width="960" height="320" fill="url(#twill-45)" />
+
+    <!-- Hard Platinum drop shadow -->
+    <rect x="60" y="38" width="848" height="252" fill="#1e1e33" fill-opacity="0.34" shape-rendering="crispEdges" />
+
+    <!-- Platinum 9 Window Chrome -->
+    <g shape-rendering="crispEdges">
+      <!-- Outer window border and grey body -->
+      <rect x="56" y="34" width="848" height="252" fill="#262626" />
+      <rect x="57" y="35" width="846" height="250" fill="#dddddd" />
+      <!-- Window outer bevels -->
+      <rect x="57" y="35" width="845" height="1" fill="#ffffff" />
+      <rect x="57" y="35" width="1" height="249" fill="#ffffff" />
+      <rect x="58" y="284" width="845" height="1" fill="#999999" />
+      <rect x="902" y="36" width="1" height="249" fill="#999999" />
+
+      <!-- Titlebar pinstripes (6 grooves) -->
+      <g>
+        <rect x="86" y="42" width="770" height="1" fill="#ffffff" />
+        <rect x="86" y="43" width="770" height="1" fill="#777777" />
+        <rect x="86" y="45" width="770" height="1" fill="#ffffff" />
+        <rect x="86" y="46" width="770" height="1" fill="#777777" />
+        <rect x="86" y="48" width="770" height="1" fill="#ffffff" />
+        <rect x="86" y="49" width="770" height="1" fill="#777777" />
+        <rect x="86" y="51" width="770" height="1" fill="#ffffff" />
+        <rect x="86" y="52" width="770" height="1" fill="#777777" />
+        <rect x="86" y="54" width="770" height="1" fill="#ffffff" />
+        <rect x="86" y="55" width="770" height="1" fill="#777777" />
+      </g>
+
+      <!-- Close box (left) -->
+      <rect x="66" y="42" width="14" height="14" fill="#ffffff" />
+      <rect x="66" y="42" width="13" height="13" fill="#777777" />
+      <rect x="67" y="43" width="12" height="12" fill="#262626" />
+      <rect x="68" y="44" width="10" height="10" fill="#cccccc" />
+      <rect x="68" y="44" width="9" height="1" fill="#ffffff" />
+      <rect x="68" y="44" width="1" height="9" fill="#ffffff" />
+      <rect x="69" y="53" width="9" height="1" fill="#888888" />
+      <rect x="77" y="45" width="1" height="9" fill="#888888" />
+
+      <!-- Zoom box (right, inner) -->
+      <rect x="862" y="42" width="14" height="14" fill="#ffffff" />
+      <rect x="862" y="42" width="13" height="13" fill="#777777" />
+      <rect x="863" y="43" width="12" height="12" fill="#262626" />
+      <rect x="864" y="44" width="10" height="10" fill="#cccccc" />
+      <rect x="864" y="44" width="9" height="1" fill="#ffffff" />
+      <rect x="864" y="44" width="1" height="9" fill="#ffffff" />
+      <rect x="865" y="53" width="9" height="1" fill="#888888" />
+      <rect x="873" y="45" width="1" height="9" fill="#888888" />
+      <rect x="864" y="44" width="6" height="6" fill="#262626" />
+      <rect x="865" y="45" width="4" height="4" fill="#dddddd" />
+
+      <!-- WindowShade box (right, outer) -->
+      <rect x="880" y="42" width="14" height="14" fill="#ffffff" />
+      <rect x="880" y="42" width="13" height="13" fill="#777777" />
+      <rect x="881" y="43" width="12" height="12" fill="#262626" />
+      <rect x="882" y="44" width="10" height="10" fill="#cccccc" />
+      <rect x="882" y="44" width="9" height="1" fill="#ffffff" />
+      <rect x="882" y="44" width="1" height="9" fill="#ffffff" />
+      <rect x="883" y="53" width="9" height="1" fill="#888888" />
+      <rect x="891" y="45" width="1" height="9" fill="#888888" />
+      <rect x="883" y="47" width="8" height="1" fill="#262626" />
+      <rect x="883" y="49" width="8" height="1" fill="#262626" />
+
+      <!-- Title background knock-out (sized with cross-OS font buffer) -->
+      <rect x="368" y="39" width="224" height="20" fill="#dddddd" />
+
+      <!-- Recessed content well -->
+      <rect x="63" y="64" width="834" height="214" fill="#888888" />
+      <rect x="64" y="65" width="833" height="213" fill="#ffffff" />
+      <rect x="64" y="65" width="832" height="212" fill="#262626" />
+      <rect x="65" y="66" width="830" height="210" fill="#f3f3f6" />
+    </g>
+
+    <!-- Titlebar label -->
+    <text
+      x="480"
+      y="53.5"
+      text-anchor="middle"
+      font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+      font-size="13.5"
+      font-weight="600"
+      fill="#1b1b1b"
+      letter-spacing="0.2"
+    >Welcome — rcyw.github.io</text>
+
+    <!-- Wayne's signature 32x32 Platinum 9 pixel blue cat avatar (integer 4x = 128x128) -->
+    <g transform="translate(100, 107) scale(4)" shape-rendering="crispEdges">
+      <rect x="1" y="1" width="30" height="30" fill="#262626" />
+      <rect x="2" y="2" width="28" height="28" fill="#cccccc" />
+      <path fill="#ffffff" d="M2 2h28v1H3v26H2z" />
+      <path fill="#808080" d="M29 3h1v27H3v-1h26z" />
+      <rect x="4" y="4" width="24" height="24" fill="#6f6f6f" />
+      <path fill="#ffffff" d="M27 5h1v23H5v-1h22z" />
+      <rect x="5" y="5" width="22" height="22" fill="#ece8de" />
+      <rect x="13" y="5" width="12" height="8" fill="#d9d4c8" />
+      <path fill="#3b3e46" d="M8 6h2v1h1v1h1v1h7V9h1V8h1V7h2v1h1v4h1v5h-1v3h-1v2h-1v5H6v-3h1v-3h1v-2H7v-5h1v-2H7V7h1z" />
+      <path fill="#636773" d="M8 7h1v1h1v1h2v1h7V9h2V8h2v4h1v5h-1v3h-1v2h-1v5H7v-3h1v-3h1v-2H8v-5h1v-2H8z" />
+      <path fill="#4a4d57" d="M9 8h1v2H9zM22 9h1v2h-1z" />
+      <path fill="#aeb3bf" d="M8 7h1v1H8zM21 8h2v1h-2z" />
+      <path fill="#808594" d="M12 10h8v1h-8zM8 14h2v4H8zM22 14h2v4h-2zM12 17h2v2h-2zM18 17h3v2h-3zM9 22h3v2H9zM10 25h4v2h-4zM16 24h3v2h-3z" />
+      <path fill="#9ba0ae" d="M14 10h4v1h-4zM9 15h1v2H9zM23 15h1v2h-1zM13 17h1v1h-1zM19 17h1v1h-1z" />
+      <path fill="#484b55" d="M13 20h6v2h-6zM14 22h4v1h-4zM8 21h2v1H8zM12 23h2v1h-2z" />
+      <rect x="11" y="12" width="3" height="3" fill="#18181d" />
+      <rect x="11" y="14" width="2" height="1" fill="#cfa04a" />
+      <rect x="13" y="14" width="1" height="1" fill="#a87b30" />
+      <rect x="12" y="12" width="1" height="1" fill="#ffffff" />
+      <rect x="19" y="12" width="3" height="3" fill="#18181d" />
+      <rect x="19" y="14" width="2" height="1" fill="#cfa04a" />
+      <rect x="21" y="14" width="1" height="1" fill="#a87b30" />
+      <rect x="20" y="12" width="1" height="1" fill="#ffffff" />
+      <path fill="#1d1e24" d="M15 15h3v1h-1v1h-1v-1h-1z" />
+      <path fill="#2d2f36" d="M14 18h1v1h-1zM18 18h1v1h-1z" />
+      <rect x="15" y="18" width="3" height="2" fill="#e6798f" />
+      <rect x="16" y="18" width="2" height="1" fill="#ffb8c6" />
+    </g>
+
+    <!-- Identity & bio copy -->
+    <text
+      x="260"
+      y="144"
+      font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace"
+      font-size="38"
+      font-weight="600"
+      fill="#1b1f2a"
+      letter-spacing="0.4"
+    >Wayne<tspan dx="16" font-size="24" font-weight="500" fill="#4b6ea9">@rcyw</tspan></text>
+
+    <text
+      x="260"
+      y="179"
+      font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+      font-size="18"
+      font-weight="400"
+      fill="#434a59"
+    >Open-source tools for people working with AI agents.</text>
+
+    <!-- Kernel status & CTA row -->
+    <circle cx="266" cy="218" r="4.5" fill="#2f9e44" stroke="#262626" stroke-width="1" />
+    <text
+      x="279"
+      y="223"
+      font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace"
+      font-size="13.5"
+      fill="#525a6a"
+    >OS 9 Desktop · Alpine Linux in Browser</text>
+
+    <!-- Classic Platinum 9 Default CTA Button -->
+    <g>
+      <rect x="679" y="195" width="182" height="46" rx="7" fill="none" stroke="#262626" stroke-width="2" />
+      <rect x="684" y="200" width="172" height="36" rx="4" fill="#dddddd" stroke="#262626" stroke-width="1.2" />
+      <line x1="686" y1="201.5" x2="854" y2="201.5" stroke="#ffffff" stroke-width="1.2" />
+      <line x1="685.5" y1="201" x2="685.5" y2="234" stroke="#ffffff" stroke-width="1.2" />
+      <line x1="686" y1="234.5" x2="854" y2="234.5" stroke="#888888" stroke-width="1.2" />
+      <line x1="854.5" y1="202" x2="854.5" y2="235" stroke="#888888" stroke-width="1.2" />
+      <text
+        x="770"
+        y="223"
+        text-anchor="middle"
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+        font-size="14"
+        font-weight="700"
+        fill="#141414"
+      >Open Desktop ↗</text>
+    </g>
+
+    <!-- Subtle outer card hairline for crisp light/dark mode framing -->
+    <rect x="0.5" y="0.5" width="959" height="319" rx="7.5" ry="7.5" fill="none" stroke="#262626" stroke-opacity="0.45" />
+  </g>
+</svg>
